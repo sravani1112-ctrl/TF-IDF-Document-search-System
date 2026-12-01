@@ -216,16 +216,7 @@ Each search result can include:
 - Similarity Score
 - Document Preview
 - Full Document Content
-
-## Applications
-
-- News article retrieval
-- Digital libraries
-- Document management systems
-- Research paper search
-- Information retrieval systems
-- Content discovery platforms
-
+- 
 ## Future Enhancements
 
 - Add support for more document formats.
